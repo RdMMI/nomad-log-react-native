@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "reactNativeCourse",
+    "slug": "reactNativeCourse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "reactnativecourse",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.reactnativecourse"
+    },
+    "android": {
+      "package": "com.reactnativecourse",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a1b40930-28c5-4831-ac01-fa533c703916"
+      }
+    }
+  }
+}
