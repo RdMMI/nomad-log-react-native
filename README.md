@@ -1,3 +1,5 @@
+Bonjour, suite à une crise de panique lundi 29 juin, je n'ai pas pu assister au cours. Olivier (élève de la classe) m'a donc donné le code en fin de journée pour que je puisse initier le projet. J'ai repris ce code pour créer ce projet. C'est pour cela que l'on le voit dans les contributeurs sur GitHub. Le code d'Olivier sert juste à créer le projet, ensuite c'est moi qui ai tout fait bien sûr.
+
 # 🚀 NomadLog - Documentation Technique
 
 NomadLog est une application mobile de carnet de voyages permettant aux utilisateurs de documenter leurs souvenirs via des polaroïds géolocalisés.
