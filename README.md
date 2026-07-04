@@ -32,8 +32,8 @@ Avant de lancer le projet, assurez-vous d'avoir installé les éléments suivant
    ```
 4. Créer un fichier `.env.local` à la racine du projet et y ajouter les variables d'environnement nécessaires pour Supabase :
    ```
-   EXPO_PUBLIC_SUPABASE_URL=votre_url_supabase
-   EXPO_PUBLIC_SUPABASE_ANON_KEY=votre_cle_anonyme_supabase
+   EXPO_PUBLIC_SUPABASE_URL=https://vuxjkfjnxqewhqsxwkrs.supabase.co
+   EXPO_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_29_--zsf-E3E0IF_nhSbpA_5jvCyZtX
    ```
 
 ---
